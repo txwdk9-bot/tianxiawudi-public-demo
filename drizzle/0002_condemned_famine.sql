@@ -1,0 +1,2 @@
+CREATE INDEX `traffic_samples_recorded_at_idx` ON `traffic_samples` (`recorded_at`);--> statement-breakpoint
+CREATE INDEX `vps_telemetry_vps_recorded_at_idx` ON `vps_telemetry` (`vps_id`,`recorded_at`);

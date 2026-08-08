@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Only verified APKs in cache/updates can be granted to Android's package installer. -->
+    <cache-path
+        name="verified_updates"
+        path="updates/" />
+    <!-- Private one-shot camera frames for on-device portal OCR. They are
+         deleted after recognition and are never exposed outside the chooser. -->
+    <cache-path
+        name="portal_imports"
+        path="imports/" />
+</paths>

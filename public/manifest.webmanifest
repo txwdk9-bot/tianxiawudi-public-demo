@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "天下无敌",
+  "short_name": "天下无敌",
+  "description": "统一管理网络资源、服务器与境外长期订阅",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#5b392f",
+  "theme_color": "#d9915e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
